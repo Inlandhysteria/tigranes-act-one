@@ -10,7 +10,7 @@ This is the first act: five main missions and seventeen side quests, in the city
 
 ## Download
 
-**[Download the game](../../releases/latest)**: under "Assets", take the file `Tigranes-Act-I.zip` (745 MB).
+**[Download the game](../../releases/latest)**: under "Assets", take the file `Tigranes.-.ACT.1.zip` (745 MB).
 
 1. Unzip the whole folder. Do not start the game from inside the zip.
 2. Double-click `Tigranes.exe`.
