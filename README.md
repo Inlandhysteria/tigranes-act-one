@@ -18,6 +18,12 @@ This is the first act: five main missions and seventeen side quests, in the city
 
 You need Windows 10 or 11 (64 bit), a mouse and a keyboard. Nothing is installed: to remove the game, delete its folder.
 
+## Updates
+
+You download the game only once. When it starts, it looks into the folder [updates](updates) of this page. If something new is there, the first page of the game shows a button: one click brings a small file with only the changes, and the game starts again. Your saved games stay as they are.
+
+Without internet the game simply starts. To switch this off: Settings, The game, "Look for updates".
+
 ## The keys
 
 You can change them in the game: Settings, The keys.
