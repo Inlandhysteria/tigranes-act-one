@@ -1,0 +1,32 @@
+WHO RECORDED THESE SOUNDS
+=========================
+Every sound of the game is a mix of short recordings of real things: I cut them, moved their tone, and laid them one over the other.
+
+Free for everybody, no name asked (Creative Commons Zero). I name them because their work is good:
+  Kenney (kenney.nl), Wyzowl ("SFX Kit"), the samples of Sonic Pi, authors of OpenGameArt and Freesound collected in the package
+  "game-sound-effects", and from Freesound: davdud101, Adam_N, JohnsonBrandEditing, lmbubec, MrPokephile, Ali_6868, Julien Matthey,
+  jberkuta14, tcrocker68, pushkin, Archeos.
+
+Free if we name them (Creative Commons Attribution). These names must stay with the game, also on the day when it is published:
+  CGEffex           blows of a fist            freesound.org/s/98341     CC BY 4.0
+  geoffbarkman      knife on a hard thing      freesound.org/s/53442     CC BY 4.0
+  swuing            footsteps                  freesound.org/s/38873, 38874, 38876     CC BY 3.0
+  ceberation        footsteps on tiles         freesound.org/s/235524    CC BY 3.0
+  EminYILDIRIM      footsteps in water         freesound.org/s/608663    CC BY 4.0
+  orginaljun        something that slides      freesound.org/s/157832    CC BY 3.0
+  Iceofdoom         a man's voice              freesound.org/s/411086    CC BY 4.0
+  dersuperanton     a man's voice              freesound.org/s/437649    CC BY 3.0
+  creativeheroes    a man's voice              freesound.org/s/84353     CC BY 4.0
+  thanvannispen     a man's and a woman's voice  freesound.org/s/9432, 9429     CC BY 4.0
+  (they reached us through the free game C-Dogs SDL)
+  The licences: creativecommons.org/licenses/by/3.0 and creativecommons.org/licenses/by/4.0. All of these recordings were changed.
+
+Made by the computer: the strings of the lyre, the weight under the heaviest blows, the trumpet of the camp, the lid of stone,
+the threads of a canvas when a knife goes through it, the people who sing at Anaplus, and the old monk who sings alone.
+Nobody has ever sung these two songs: every throat is calculated, and the melodies belong to this game.
+Another song is real. What the girl plays at the last dinner stands with its notes on a gravestone from Tralles, about 1900 years old:
+a man called Seikilos had it cut into the stone. It is the oldest song that we have from its first note to its last. (en.wikipedia.org/wiki/Seikilos_epitaph)
+
+
+MUSIC (folder music)
+The song of Tigranes: our own melody, played with the instruments of the collection "FluidR3 GM" by Frank Wen (MIT licence).
